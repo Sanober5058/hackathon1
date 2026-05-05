@@ -286,7 +286,7 @@ By establishing this distributed nervous system now, we ensure our high-level AI
 1. **Implement a Service:** Modify the package to include a Service node. The client sends an $(X,Y)$ coordinate, and the server calculates and returns the Euclidean distance from the origin.
 2. **Extend the URDF:** Add two "arm" links to the humanoid torso URDF, connected by `revolute` shoulder joints.
 
-*Ready to put this together? Once you have mastered these basics, head over to the [Capstone Walkthrough](../capstone/1-walkthrough) to see how ROS 2 ties together Vision, Language, and Action.*
+*Ready to put this together? Once you have mastered these basics, head over to the [Capstone Walkthrough](../capstone/1-walkthrough.md) to see how ROS 2 ties together Vision, Language, and Action.*
 
 ---
 

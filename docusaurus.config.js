@@ -5,12 +5,23 @@
 // See: https://docusaurus.io/docs/api/docusaurus-config
 
 import {themes as prismThemes} from 'prism-react-renderer';
+import remarkMath from 'remark-math';
+import rehypeKatex from 'rehype-katex';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'Physical AI & Humanoid Robotics',
   tagline: 'Bridging Digital Intelligence and Embodied Action',
   favicon: 'img/favicon.ico',
+
+  stylesheets: [
+    {
+      href: 'https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css',
+      type: 'text/css',
+      integrity: 'sha384-n8MVd4RsNIU0tAv4ct0nTa8RE0mJiSD+qROGlpJUIF4iJ5ACl8BWko73B/0XW9En',
+      crossorigin: 'anonymous',
+    },
+  ],
 
   // Set the production url of your site here
   url: 'https://your-docusaurus-site.example.com',
@@ -41,6 +52,8 @@ const config = {
       ({
         docs: {
           sidebarPath: './sidebars.js',
+          remarkPlugins: [remarkMath],
+          rehypePlugins: [rehypeKatex],
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl: 'https://github.com/robotics-author/physical-ai-course/tree/main/',

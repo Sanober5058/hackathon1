@@ -1,9 +1,0 @@
-{
-  "type": "mdx",
-  "permalink": "/hardware",
-  "source": "@site/src/pages/hardware.mdx",
-  "title": "Hardware Requirements",
-  "description": "To successfully follow the \"Physical AI & Humanoid Robotics\" curriculum, you will need the following hardware setup.",
-  "frontMatter": {},
-  "unlisted": false
-}
