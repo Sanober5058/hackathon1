@@ -1,0 +1,28 @@
+{
+  "id": "appendices/glossary",
+  "title": "Glossary",
+  "description": "- ROS 2: Robot Operating System 2, the middleware used for robotic applications.",
+  "source": "@site/docs/appendices/1-glossary.md",
+  "sourceDirName": "appendices",
+  "slug": "/appendices/glossary",
+  "permalink": "/docs/appendices/glossary",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/robotics-author/physical-ai-course/tree/main/docs/appendices/1-glossary.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Glossary"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Capstone Walkthrough",
+    "permalink": "/docs/capstone/walkthrough"
+  },
+  "next": {
+    "title": "Hardware Buying Guide",
+    "permalink": "/docs/appendices/hardware-buying-guide"
+  }
+}

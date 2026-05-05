@@ -1,0 +1,28 @@
+{
+  "id": "appendices/troubleshooting",
+  "title": "Troubleshooting",
+  "description": "ROS 2 Networking Issues",
+  "source": "@site/docs/appendices/3-troubleshooting.md",
+  "sourceDirName": "appendices",
+  "slug": "/appendices/troubleshooting",
+  "permalink": "/docs/appendices/troubleshooting",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/robotics-author/physical-ai-course/tree/main/docs/appendices/3-troubleshooting.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Troubleshooting"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Hardware Buying Guide",
+    "permalink": "/docs/appendices/hardware-buying-guide"
+  },
+  "next": {
+    "title": "Further Reading",
+    "permalink": "/docs/appendices/further-reading"
+  }
+}

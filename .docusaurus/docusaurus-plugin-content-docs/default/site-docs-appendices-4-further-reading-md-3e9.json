@@ -1,0 +1,28 @@
+{
+  "id": "appendices/further-reading",
+  "title": "Further Reading",
+  "description": "- ROS 2 Documentation",
+  "source": "@site/docs/appendices/4-further-reading.md",
+  "sourceDirName": "appendices",
+  "slug": "/appendices/further-reading",
+  "permalink": "/docs/appendices/further-reading",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/robotics-author/physical-ai-course/tree/main/docs/appendices/4-further-reading.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Further Reading"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Troubleshooting",
+    "permalink": "/docs/appendices/troubleshooting"
+  },
+  "next": {
+    "title": "Deployment Guide",
+    "permalink": "/docs/deployment-guide"
+  }
+}

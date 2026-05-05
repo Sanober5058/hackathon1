@@ -1,0 +1,9 @@
+{
+  "type": "mdx",
+  "permalink": "/about",
+  "source": "@site/src/pages/about.mdx",
+  "title": "About the Book",
+  "description": "\"Physical AI & Humanoid Robotics: Bridging Digital Intelligence and Embodied Action\" is a comprehensive textbook designed to bridge the gap between AI algorithms and physical robotic bodies.",
+  "frontMatter": {},
+  "unlisted": false
+}

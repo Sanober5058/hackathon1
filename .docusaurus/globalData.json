@@ -1,0 +1,83 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "appendices/further-reading",
+              "path": "/docs/appendices/further-reading",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "appendices/glossary",
+              "path": "/docs/appendices/glossary",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "appendices/hardware-buying-guide",
+              "path": "/docs/appendices/hardware-buying-guide",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "appendices/troubleshooting",
+              "path": "/docs/appendices/troubleshooting",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "capstone/walkthrough",
+              "path": "/docs/capstone/walkthrough",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "deployment-guide",
+              "path": "/docs/deployment-guide",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "intro",
+              "path": "/docs/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module1/nervous-system",
+              "path": "/docs/module1/nervous-system",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module2/digital-twin",
+              "path": "/docs/module2/digital-twin",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module3/robot-brain",
+              "path": "/docs/module3/robot-brain",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module4/vla",
+              "path": "/docs/module4/vla",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/docs/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

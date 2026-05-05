@@ -1,0 +1,24 @@
+{
+  "id": "deployment-guide",
+  "title": "Deployment Guide",
+  "description": "This guide covers the deployment of the Physical AI Docusaurus textbook (frontend) and the RAG Chatbot (backend).",
+  "source": "@site/docs/deployment-guide.md",
+  "sourceDirName": ".",
+  "slug": "/deployment-guide",
+  "permalink": "/docs/deployment-guide",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/robotics-author/physical-ai-course/tree/main/docs/deployment-guide.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5,
+    "title": "Deployment Guide"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Further Reading",
+    "permalink": "/docs/appendices/further-reading"
+  }
+}
